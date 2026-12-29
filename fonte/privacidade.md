@@ -5,7 +5,7 @@ permalink: /privacidade/
 
 # Política de privacidade do Scrutia
 
-Última atualização: 25 de dezembro de 2026.
+Última atualização: 29 de dezembro de 2026.
 
 O Scrutia é um aplicativo de estudo bíblico que funciona no seu aparelho, sem conta e sem servidor próprio. **Não coletamos, não vendemos e não compartilhamos dados pessoais**, e o app não tem anúncios nem ferramentas de análise ou rastreamento.
 
@@ -17,6 +17,7 @@ Tudo o que você cria fica só no aparelho: estudos e as imagens neles, pedidos 
 
 1. **Baixar versões da Bíblia.** Ao abrir a tela de versões, o app consulta uma lista e baixa os arquivos escolhidos do repositório público `andervoc/scrutia-biblias`, hospedado no GitHub. O GitHub vê o endereço de IP do aparelho, como em qualquer download. O app não envia nenhum dado seu nessas consultas.
 2. **Projetar o púlpito numa TV ou projetor.** Se você usar essa função, o app procura aparelhos na sua rede local (Wi-Fi) e envia a eles as imagens dos slides, direto do aparelho, sem passar pela internet.
+3. **Enviar o púlpito para um computador com o Scrutia.** Se você digitar o endereço do computador, o app se conecta a ele pela rede local e, depois que o operador aceita e você confirma o código, envia o que está no púlpito (título, texto, imagens, áudio e vídeo do estudo) e o nome do modelo do aparelho, por conexão criptografada e sem passar pela internet. O celular lembra o último endereço digitado. No computador, o recebimento começa desligado, e os arquivos recebidos ficam lá até o Scrutia ser aberto de novo, quando são apagados.
 
 Fora isso, o app não se conecta a nada. Sem internet, a leitura, os estudos e as demais funções continuam funcionando.
 

@@ -8,7 +8,7 @@ Scrutia reúne Bíblia, estudos e modo púlpito no seu Android. Funciona sem int
 
 - Leia sem baixar nada. A Bíblia Livre e a Nova Bíblia Viva já vêm no app. Busque palavras, marque versículos, ajuste a letra, use o tema claro ou escuro.
 - Prepare seu estudo. Escreva com texto formatado, imagens e referências bíblicas. Organize em pastas e subpastas. Exporte em PDF ou leve o arquivo .estudo para outro aparelho.
-- Pregue sem perder o fio. O modo púlpito mostra páginas inteiras e cronômetro, e projeta o versículo numa TV ou projetor da sua rede.
+- Pregue sem perder o fio. O modo púlpito mostra páginas inteiras e cronômetro, e projeta o versículo numa TV ou projetor da sua rede. O envio da página para um computador com o Scrutia está em teste.
 - Siga durante a semana. Planos de leitura, pedidos de oração com diário e memorização de versículos com revisão em intervalos crescentes.
 
 ## Perguntas frequentes

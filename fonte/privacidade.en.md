@@ -1,6 +1,6 @@
 # Scrutia privacy policy
 
-Last updated: December 25, 2026.
+Last updated: December 29, 2026.
 
 This is a translation. If it differs from the [Portuguese version](/privacidade/), the Portuguese version prevails.
 
@@ -14,6 +14,7 @@ Everything you create stays only on your device: studies and the images in them,
 
 1. **Downloading Bible versions.** When you open the versions screen, the app fetches a list and downloads the files you choose from the public repository `andervoc/scrutia-biblias`, hosted on GitHub. GitHub sees the device's IP address, as with any download. The app sends none of your data in these requests.
 2. **Showing the pulpit slides on a TV or projector.** If you use this feature, the app looks for devices on your local network (Wi-Fi) and sends them the slide images, directly from your device, without going through the internet.
+3. **Sending the pulpit to a computer running Scrutia.** If you type the computer's address, the app connects to it over the local network and, after the operator accepts and you confirm the code, sends what is in the pulpit (the study's title, text, images, audio and video) and your device's model name, over an encrypted connection and without going through the internet. The phone remembers the last address you typed. On the computer, receiving starts turned off, and received files stay there until Scrutia is opened again, when they are deleted.
 
 Apart from that, the app connects to nothing. Without internet, reading, studies and the other features keep working.
 
