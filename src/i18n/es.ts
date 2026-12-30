@@ -20,7 +20,7 @@ export const es: Dictionary = {
     featuresHeading: "De la lectura al púlpito",
     features: [
       ["Lee sin descargar nada.", "La Reina-Valera 1909 viene incluida en la app. Busca palabras, marca versículos, ajusta el tamaño de la letra, usa el tema claro u oscuro."],
-      ["Prepara tu estudio.", "Escribe con formato, imágenes y referencias bíblicas. Organiza en carpetas y subcarpetas. Exporta a PDF o lleva el archivo .estudo a otro dispositivo."],
+      ["Prepara tu estudio.", "Escribe con formato, imágenes y referencias bíblicas. Organiza en carpetas y subcarpetas. Exporta a PDF o lleva el archivo .estudo a otro dispositivo. Si el estudio ya está allí con otro título o texto, tú eliges: reemplazarlo o conservar los dos."],
       ["Predica sin perder el hilo.", "El modo púlpito muestra páginas completas y un cronómetro, y proyecta el versículo en una TV o un proyector de tu red. El envío de la página a una computadora con Scrutia está en prueba."],
       ["Sigue durante la semana.", "Planes de lectura, peticiones de oración con diario y memorización de versículos con repaso en intervalos crecientes."],
     ],
