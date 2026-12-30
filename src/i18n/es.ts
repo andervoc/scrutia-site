@@ -53,7 +53,7 @@ export const es: Dictionary = {
     habit: "Prepara solo tu próximo mensaje o clase en Scrutia. Tu documento y tu cuaderno siguen donde están.",
     desktopHeading: "Y en la computadora de la iglesia",
     desktop:
-      "El programa de Scrutia para la computadora de la iglesia está en construcción: sirve para proyectar el culto en una segunda pantalla, con Biblia, letras, orden del culto y multimedia, sin internet. Está pensado para recibir el púlpito de la app por Wi-Fi, cuando el operador lo acepta, en Linux y Windows. Todavía no hay descarga. Si a tu iglesia le interesa, dilo en el mensaje.",
+      "El programa de Scrutia para la computadora de la iglesia está en construcción: sirve para proyectar el culto en una segunda pantalla, con Biblia, letras, orden del culto y multimedia, sin internet. Pon tu estudio en el orden del culto y muestra en la pantalla grande las mismas páginas de la tablet. Está pensado para recibir el púlpito de la app por Wi-Fi, cuando el operador lo acepta, en Linux y Windows. Todavía no hay descarga. Si a tu iglesia le interesa, dilo en el mensaje.",
     stepsLabel: "Cómo entrar en la prueba",
     steps: ["Envía tu nombre y el Gmail que usas en Play Store.", "Te avisamos cuando se abra la prueba y tu acceso esté habilitado.", "Descarga desde Play Store y úsala en tu próximo mensaje o clase."],
     testHeading: "Pide acceso a la prueba cerrada",
