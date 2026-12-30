@@ -55,7 +55,7 @@ export const es: Dictionary = {
     desktop:
       "El programa de Scrutia para la computadora de la iglesia está en construcción: sirve para proyectar el culto en una segunda pantalla, con Biblia, letras, orden del culto y multimedia, sin internet. Pon tu estudio en el orden del culto y muestra en la pantalla grande las mismas páginas de la tablet. Lee y compara la Biblia en la computadora, y lleva el pasaje a la pantalla grande cuando quieras. Marca lo que importa: resalta en cuatro colores, anota en el versículo, marca los capítulos leídos y lleva todo de la computadora a la tablet en el mismo archivo. Del versículo al estudio en un clic: selecciona el pasaje mientras lees y empieza a escribir. ¿Tu iglesia usa otra traducción? Si tienes derecho a usar el texto, importa el archivo y lee, compara y proyecta con ella. Está pensado para recibir el púlpito de la app por Wi-Fi, cuando el operador lo acepta, en Linux y Windows. Todavía no hay descarga. Si a tu iglesia le interesa, dilo en el mensaje.",
     stepsLabel: "Cómo entrar en la prueba",
-    steps: ["Envía tu nombre y el Gmail que usas en Play Store.", "Te avisamos cuando se abra la prueba y tu acceso esté habilitado.", "Descarga desde Play Store y úsala en tu próximo mensaje o clase."],
+    steps: ["Envía tu nombre y el Gmail que usas en Play Store.", "Te avisamos cuando se abra la prueba y tu acceso esté habilitado.", "Descárgala desde Play Store y úsala en tu próximo mensaje o clase."],
     testHeading: "Pide acceso a la prueba cerrada",
     testIntro: "Si predicas, enseñas o diriges un estudio bíblico, usa Scrutia antes del lanzamiento.",
     whatsappButton: "Pedir mi acceso por WhatsApp",
