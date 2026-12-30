@@ -4,14 +4,19 @@ import { Alternates, LanguageLinks, site } from "../languages";
 export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; whatsapp: string }) {
   const h = t.home;
   const wa = `https://wa.me/${whatsapp}?text=${encodeURIComponent(h.whatsappText)}`;
-  const shots = [
-    ["captura-1-leitor", h.shotReader],
-    ["captura-4-estudo", h.shotEditor],
-    ["captura-5-pulpito", h.shotPulpit],
-  ];
   const url = site + t.paths.home;
   // cada idioma tem as suas capturas e a sua og.png, na pasta da própria rota
   const shotsPath = `/capturas${t.paths.home}`;
+  const shot = (file: string, alt: string, lazy = true) => (
+    <img className="shot" src={`${shotsPath}${file}.png`} alt={alt} width="800" height="1180" loading={lazy ? "lazy" : undefined} />
+  );
+  // uma entrada por passo da história, na ordem de h.features
+  const stories = [
+    [["captura-1-leitor", h.shotReader], ["captura-2-busca", h.shotSearch]],
+    [["captura-4-estudo", h.shotEditor]],
+    [["captura-6-pulpito-versiculo", h.shotVerse]],
+  ];
+  const shots = [...stories.flat(), ["captura-5-pulpito", h.shotPulpit]];
   const ogImage = `${url}og.png`;
   const jsonLd = {
     "@context": "https://schema.org",
@@ -59,7 +64,7 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         {/* dado estruturado, não JavaScript; "<" escapado para não fechar a tag */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       </head>
-      <body>
+      <body className="home">
         <header className="site-header">
           <div className="wrap">
             <picture>
@@ -69,47 +74,84 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
             <a className="btn" href="#testar">{h.wantTest}</a>
           </div>
         </header>
-        <main className="wrap">
-          <section className="hero">
+        <main>
+          <section className="hero wrap">
             <div>
-            <h1>{h.heading}</h1>
-            <p className="lead">{h.lead}</p>
-            <p><a className="btn" href="#testar">{h.wantTest}</a></p>
-            <p>{h.offer} {h.waitlist}</p>
+              <h1>{h.heading} <em>{h.headingAccent}</em></h1>
+              <p className="lead">{h.lead}</p>
+              <p className="actions">
+                <a className="btn" href="#testar">{h.wantTest}</a>
+                <a href="#como">{h.seeHow}</a>
+              </p>
+              <p className="muted">{h.offer} {h.waitlist}</p>
             </div>
-            <img className="shot" src={`${shotsPath}captura-5-pulpito.png`} alt={h.shotPulpit} width="400" height="590" />
+            <div className="stack">
+              {shot("captura-4-estudo", h.shotEditor, false)}
+              {shot("captura-5-pulpito", h.shotPulpit, false)}
+            </div>
           </section>
-          <section>
+          <section id="como" className="story wrap">
             <h2>{h.featuresHeading}</h2>
-            <ul>
-              {h.features.map(([name, text]) => (
-                <li key={name}><strong>{name}</strong> {text}</li>
-              ))}
-            </ul>
-            <div className="shots">
-              {shots.slice(0, 2).map(([file, alt]) => (
-                <img key={file} className="shot" src={`${shotsPath}${file}.png`} alt={alt} width="400" height="590" loading="lazy" />
-              ))}
-            </div>
-          </section>
-          <section>
-            <h2>{h.dataHeading}</h2>
-            <p>{h.dataBefore}<a href={t.paths.privacy}>{h.policyLink}</a>.</p>
-          </section>
-          <section className="faq">
-            <h2>{h.faqHeading}</h2>
-            {h.faq.map(([question, answer]) => (
-              <div key={question}>
-                <h3>{question}</h3>
-                <p>{answer}</p>
+            {stories.map((images, i) => (
+              <div className="step" key={h.features[i][0]}>
+                <div>
+                  <h3>{h.features[i][0]}</h3>
+                  <p>{h.features[i][1]}</p>
+                </div>
+                <div className={images.length > 1 ? "pair" : "solo"}>
+                  {images.map(([file, alt]) => (
+                    <div key={file}>{shot(file, alt)}</div>
+                  ))}
+                </div>
               </div>
             ))}
+            <div className="week">
+              <h3>{h.features[3][0]}</h3>
+              <p>{h.features[3][1]}</p>
+            </div>
           </section>
-          <section id="testar" className="card">
-            <h2 style={{ marginTop: 0 }}>{h.testHeading}</h2>
-            <p>{h.testIntro}</p>
-            <p><a className="btn" href={wa}>{h.whatsappButton}</a></p>
-            <p>{h.emailBefore}<a href={`mailto:${email}`}>{email}</a>.</p>
+          <section className="band">
+            <div className="wrap">
+              <h2>{h.dataHeading}</h2>
+              <ul className="points">
+                {h.dataPoints.map(([name, text]) => (
+                  <li key={name}><strong>{name}</strong> {text}</li>
+                ))}
+              </ul>
+              <p>{h.dataBefore}<a href={t.paths.privacy}>{h.policyLink}</a>.</p>
+            </div>
+          </section>
+          <section className="faq wrap">
+            <h2>{h.faqHeading}</h2>
+            <div>
+              {h.faq.map(([question, answer]) => (
+                <details key={question}>
+                  <summary>{question}</summary>
+                  <p>{answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+          <section id="testar" className="join wrap">
+            <div>
+              <h2>{h.habitHeading}</h2>
+              <p className="lead">{h.habit}</p>
+            </div>
+            <div className="card">
+              <h3>{h.testHeading}</h3>
+              <p>{h.testIntro}</p>
+              <ol aria-label={h.stepsLabel}>
+                {h.steps.map((step) => (
+                  <li key={step}>{step}</li>
+                ))}
+              </ol>
+              <p><a className="btn" href={wa}>{h.whatsappButton}</a></p>
+              <p className="muted">{h.emailBefore}<a href={`mailto:${email}`}>{email}</a>.</p>
+            </div>
+          </section>
+          <section className="desktop wrap">
+            <h2>{h.desktopHeading}</h2>
+            <p>{h.desktop}</p>
           </section>
         </main>
         <footer className="site-footer">
