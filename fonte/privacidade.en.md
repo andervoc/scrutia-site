@@ -20,7 +20,7 @@ Apart from that, the app connects to nothing. Without internet, reading, studies
 
 ## This website
 
-The scrutia.com.br website is hosted on GitHub Pages, which logs the IP address of visitors, like any website. We use no cookies, analytics, ads or forms. If you tap "I want to test", you leave the site and the conversation happens on WhatsApp or by email, which follow their own policies; we only keep what you yourself write to us, to arrange the test.
+The scrutia.com.br website is hosted on GitHub Pages, which logs the IP address of visitors, like any website. We use no cookies, analytics, ads or forms. If you tap "Join the test", you leave the site and the conversation happens on WhatsApp or by email, which follow their own policies; we only keep what you yourself write to us, to arrange the test.
 
 ## Files you export or import
 

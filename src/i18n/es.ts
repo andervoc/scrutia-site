@@ -46,7 +46,7 @@ export const es: Dictionary = {
       ["¿Funciona sin internet?", "Sí. La lectura y los estudios funcionan sin internet; solo hace falta para descargar otras versiones de la Biblia. La proyección usa la red local."],
       ["¿En qué dispositivos funciona?", "En Android. Estamos preparando la prueba cerrada; la app todavía no está en Play Store."],
       ["¿Incluye la NVI o la Reina-Valera 1960?", "No vienen en la app, por derechos de autor. Viene la Reina-Valera 1909 y hay otras para descargar. También puedes importar un texto que tengas derecho a usar."],
-      ["¿Y si cambio de teléfono?", "Exporta tus estudios a un archivo o activa la copia de seguridad automática en una carpeta tuya. Si el estudio ya está en el otro dispositivo con otro título o texto, tú eliges: reemplazarlo o conservar los dos."],
+      ["¿Y si cambio de teléfono?", "Exporta tus estudios a un archivo o activa la copia de seguridad automática en una carpeta tuya. Si el estudio ya está en el otro dispositivo con otro título o texto, tú eliges: sustituirlo o conservar los dos."],
       ["¿Necesito crear una cuenta?", "No, la app no pide cuenta. Para entrar en la prueba, pedimos el Gmail que usas en Play Store, para habilitar la descarga."],
     ],
     habitHeading: "No tienes que dejar lo que ya usas.",
