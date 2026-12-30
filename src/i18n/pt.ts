@@ -20,7 +20,7 @@ export const pt = {
     featuresHeading: "Da leitura ao púlpito",
     features: [
       ["Abra e leia.", "A Bíblia Livre e a Nova Bíblia Viva já vêm no app, sem baixar nada. Busque uma palavra na Bíblia inteira, marque versículos, ajuste a letra e use o tema claro ou escuro."],
-      ["Prepare a mensagem.", "Escreva com títulos, listas, citações e imagens, com as referências bíblicas ao alcance do dedo. Guarde em pastas e subpastas. Depois exporte em PDF, imprima ou leve o arquivo .estudo para outro aparelho."],
+      ["Prepare a mensagem.", "Escreva com títulos, listas, citações e imagens, com as referências bíblicas ao alcance do dedo. Guarde em pastas e subpastas. Traga seus estudos do Word: escolha um ou vários arquivos .docx e cada um vira um estudo, com títulos, listas e imagens. Leve o estudo para o papel: exporte em PDF ou imprima, só com o título e o conteúdo. Ou leve o arquivo .estudo para outro aparelho."],
       ["Pregue sem perder o fio.", "O modo púlpito mostra páginas inteiras e cronômetro. Toque numa referência para ver o versículo em letra grande, trocar de versão e projetar numa TV ou projetor da sua rede. O envio da página para um computador com o Scrutia está em teste."],
       ["Siga durante a semana.", "Planos de leitura, pedidos de oração com diário e memorização de versículos com revisão em intervalos crescentes."],
     ],

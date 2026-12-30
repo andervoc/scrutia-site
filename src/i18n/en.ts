@@ -22,7 +22,7 @@ export const en: Dictionary = {
     featuresHeading: "From reading to the pulpit",
     features: [
       ["Open and read.", "The World English Bible comes with the app, with nothing to download. Search a word across the whole Bible, highlight verses, adjust the text size and use the light or dark theme."],
-      ["Prepare your message.", "Write with headings, lists, quotes and images, with Bible references one tap away. Keep it in folders and subfolders. Then export to PDF, print it or take the .estudo file to another device."],
+      ["Prepare your message.", "Write with headings, lists, quotes and images, with Bible references one tap away. Keep it in folders and subfolders. Bring your studies from Word: pick one or more .docx files and each becomes a study, with headings, lists and images. Put your study on paper: export to PDF or print it, with just the title and the content. Or take the .estudo file to another device."],
       ["Preach without losing your place.", "Pulpit mode shows full pages and a timer. Tap a reference to see the verse in large type, switch versions and project it on a TV or projector on your network. Sending the page to a computer running Scrutia is being tested."],
       ["Keep going during the week.", "Reading plans, prayer requests with a journal and verse memorization with spaced repetition."],
     ],
