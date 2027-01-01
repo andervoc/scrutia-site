@@ -1,6 +1,6 @@
 # scrutia.com.br
 
-Site do Scrutia: a página do produto e a política de privacidade, em português, inglês e espanhol. HTML estático, gerado com React e commitado; nenhum JavaScript no navegador e nenhum recurso externo.
+Site do Scrutia: a página do produto (com o download do programa para computador) e a política de privacidade, em português, inglês e espanhol. HTML estático, gerado com React e commitado; nenhum JavaScript no navegador e nenhum recurso externo.
 
 ## Desenvolvimento
 

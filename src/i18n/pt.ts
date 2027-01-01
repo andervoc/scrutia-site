@@ -42,7 +42,7 @@ export const pt = {
     faq: [
       ["Quanto custa o Scrutia?", "Nada. O app é grátis, sem compras e sem anúncios."],
       ["Funciona sem internet?", "Sim. Leitura e estudos funcionam sem internet; ela só é necessária para baixar outras versões da Bíblia. A projeção usa a rede local."],
-      ["Em quais aparelhos funciona?", "Em Android. Estamos montando o teste fechado; o app ainda não está na Play Store."],
+      ["Em quais aparelhos funciona?", "Em Android; estamos montando o teste fechado e o app ainda não está na Play Store. No computador, há a versão beta para Windows e Linux, para baixar nesta página."],
       ["Tem NVI ou ARA?", "Não vêm no app, por direitos autorais. Vêm a Bíblia Livre e a Nova Bíblia Viva, e há outras para baixar. Você também pode importar um texto que tenha o direito de usar."],
       ["E se eu trocar de celular?", "Exporte seus estudos em arquivo ou ative o backup automático numa pasta sua. Se o estudo já estiver no outro aparelho com outro título ou texto, você escolhe: substituir ou manter os dois."],
       ["Preciso criar uma conta?", "Não, o app não pede conta. Para entrar no teste, pedimos o Gmail que você usa na Play Store, para liberar o download."],
@@ -51,7 +51,11 @@ export const pt = {
     habit: "Prepare só a próxima mensagem ou aula no Scrutia. Seu documento e seu caderno continuam onde estão.",
     desktopHeading: "E no computador da igreja",
     desktop:
-      "O Scrutia Projeção está em construção: um programa para projetar o culto num segundo monitor, com Bíblia, letras, ordem de culto e mídia, sem internet. Coloque seu estudo na ordem do culto e passe no telão as mesmas páginas do tablet. Leia e compare a Bíblia no computador, e leve o trecho para o telão quando quiser. Marque o que importa: destaque em quatro cores, anote no versículo, marque os capítulos lidos e leve tudo do computador para o tablet no mesmo arquivo. Siga um plano de leitura no computador: a Bíblia em um ano, o Novo Testamento em 90 dias ou um plano seu. Marque os dias lidos e leve o plano para o tablet no arquivo .estudo. Do versículo ao estudo em um clique: selecione o trecho na leitura e comece a escrever. Sua igreja usa outra tradução? Se você tem o direito de usar o texto, importe o arquivo e leia, compare e projete com ela. Ele é feito para receber o púlpito do app pelo Wi-Fi, depois que o operador aceita, em Linux e Windows. Ainda não há download. Se a sua igreja tem interesse, diga na mensagem.",
+      "O Scrutia Projeção está em versão beta: um programa para projetar o culto num segundo monitor, com Bíblia, letras, ordem de culto e mídia, sem internet. Coloque seu estudo na ordem do culto e passe no telão as mesmas páginas do tablet. Leia e compare a Bíblia no computador, e leve o trecho para o telão quando quiser. Marque o que importa: destaque em quatro cores, anote no versículo, marque os capítulos lidos e leve tudo do computador para o tablet no mesmo arquivo. Siga um plano de leitura no computador: a Bíblia em um ano, o Novo Testamento em 90 dias ou um plano seu. Marque os dias lidos e leve o plano para o tablet no arquivo .estudo. Do versículo ao estudo em um clique: selecione o trecho na leitura e comece a escrever. Sua igreja usa outra tradução? Se você tem o direito de usar o texto, importe o arquivo e leia, compare e projete com ela. Ele é feito para receber o púlpito do app pelo Wi-Fi, depois que o operador aceita, em Linux e Windows. Se a sua igreja tem interesse, diga na mensagem.",
+    desktopBeta: "Versão beta, grátis. Testada no Windows 11 e no Ubuntu 24.04, 64 bits. Ao abrir, o programa avisa quando há versão nova e só atualiza se você aceitar.",
+    downloadWindows: "Baixar para Windows",
+    downloadLinux: "Baixar para Linux (.deb)",
+    smartScreen: "O instalador do Windows ainda não tem certificado. Se aparecer o aviso “O Windows protegeu o computador”, clique em “Mais informações” e depois em “Executar assim mesmo”.",
     stepsLabel: "Como entrar no teste",
     steps: ["Mande seu nome e o Gmail que você usa na Play Store.", "Avisamos quando o teste abrir e o seu acesso for liberado.", "Baixe pela Play Store e use na sua próxima mensagem ou aula."],
     testHeading: "Peça acesso ao teste fechado",

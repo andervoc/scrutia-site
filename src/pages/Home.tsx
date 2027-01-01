@@ -5,6 +5,9 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
   const h = t.home;
   const wa = `https://wa.me/${whatsapp}?text=${encodeURIComponent(h.whatsappText)}`;
   const url = site + t.paths.home;
+  const release = "https://github.com/andervoc/scrutia-site/releases/latest/download/";
+  const windowsUrl = `${release}Scrutia-windows-x64-setup.exe`;
+  const linuxUrl = `${release}Scrutia-linux-amd64.deb`;
   // cada idioma tem as suas capturas e a sua og.png, na pasta da própria rota
   const shotsPath = `/capturas${t.paths.home}`;
   const shot = (file: string, alt: string, lazy = true) => (
@@ -34,6 +37,17 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
         offers: { "@type": "Offer", price: 0, priceCurrency: "BRL" },
         featureList: h.features.map(([, text]) => text),
         screenshot: shots.map(([file]) => `${site}${shotsPath}${file}.png`),
+        publisher: { "@id": `${site}/#empresa` },
+      },
+      {
+        "@type": "SoftwareApplication",
+        name: "Scrutia Projeção",
+        url,
+        operatingSystem: "Windows, Linux",
+        applicationCategory: "ReferenceApplication",
+        inLanguage: t.lang,
+        downloadUrl: [windowsUrl, linuxUrl],
+        offers: { "@type": "Offer", price: 0, priceCurrency: "BRL" },
         publisher: { "@id": `${site}/#empresa` },
       },
     ],
@@ -152,6 +166,12 @@ export function Home({ t, email, whatsapp }: { t: Dictionary; email: string; wha
           <section className="desktop wrap">
             <h2>{h.desktopHeading}</h2>
             <p>{h.desktop}</p>
+            <p>{h.desktopBeta}</p>
+            <p className="actions">
+              <a className="btn ghost" href={windowsUrl}>{h.downloadWindows}</a>
+              <a className="btn ghost" href={linuxUrl}>{h.downloadLinux}</a>
+            </p>
+            <p className="muted">{h.smartScreen}</p>
           </section>
         </main>
         <footer className="site-footer">

@@ -13,12 +13,13 @@ LANGS = {"pt-BR": ("/", "/privacidade/"), "en": ("/en/", "/en/privacy/"), "es": 
 PAGES = {f"{path[1:]}index.html": lang for lang, paths in LANGS.items() for path in paths} | {"404.html": "pt-BR"}
 CONTATO = ROOT / "contato.txt"
 EMAIL = CONTATO.read_text().strip() if CONTATO.exists() else ""
+DOWNLOADS = "https://github.com/andervoc/scrutia-site/releases/latest/download/"
 WHATSAPP = re.compile(r"^https://wa\.me/55\d{10,11}\?text=")
 
 
 def external_ok(ref):
     """Únicos links de saída permitidos (nenhum recurso externo, nunca)."""
-    return bool(WHATSAPP.match(ref)) or (EMAIL != "" and ref == f"mailto:{EMAIL}")
+    return ref.startswith(DOWNLOADS) or bool(WHATSAPP.match(ref)) or (EMAIL != "" and ref == f"mailto:{EMAIL}")
 
 
 class Page(HTMLParser):
@@ -144,6 +145,9 @@ def check_drift():
             errors.append(f"{name}: deve haver exatamente um link de WhatsApp")
         if f"mailto:{EMAIL}" not in home:
             errors.append(f"{name}: falta o e-mail de contato")
+        for file in ("Scrutia-windows-x64-setup.exe", "Scrutia-linux-amd64.deb"):
+            if f'href="{DOWNLOADS}{file}"' not in home:
+                errors.append(f"{name}: falta o link de download de {file}")
         if "Bíblia Livre" not in home:
             errors.append(f"{name}: falta o crédito da Bíblia Livre (CC BY 3.0 Brasil)")
     return errors
