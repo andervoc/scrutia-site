@@ -8,3 +8,7 @@ Site estático de scrutia.com.br (vitrine do Scrutia Estudos e política de priv
 - Peça autorização antes de cada commit e de cada publicação. Repo público (Pages gratuito): só conteúdo já público.
 - Spec e plano: `../docs/superpowers/specs/2026-12-16-site-tsc-berea-design.md` e `../docs/superpowers/plans/2026-12-16-site-tsc-berea.md`.
 - Referência: `docs/arquitetura/site.md` (publicação, política, botão, testes, o que falta).
+
+## README
+
+- `README.md`: atualize no mesmo commit quando mudar o que ele diz (recursos, versão, plataformas, comandos, publicação).
